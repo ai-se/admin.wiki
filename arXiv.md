@@ -5,18 +5,17 @@
 Upload your paper before being accepted or published in order to share it or cite it.
 
 ## How
-[Instructions](https://docs.google.com/document/d/1G4tMzH9QwEROFprNafgi4F0iE6GqZQkNzgc5yE7dy14/edit?usp=sharing)
 
 
-0. Clean latex source files.
+### Clean latex source files.
 
 Move all unnecessary files into an “old” directory. 
 
-1. No nested structure.
+### No nested structure.
 
 Every latex source file should be in one folder, no nested structure. 
 
-2. Use PDFLATEX.
+### Use PDFLATEX.
 
 How: add 
 
@@ -26,7 +25,7 @@ How: add
 
 to the first five lines of your .tex file.
 
-3. Figures.
+### Figures.
 
 - Use the standard graphicx package.
 - Figures can be in the format of pdf, eps, png, jpg.
@@ -34,7 +33,7 @@ to the first five lines of your .tex file.
 - If error occurs, check the filename of your figure, it is capital sensitive.
 - If eps figures cause errors, try converting them to pdf.
 
-4. References.
+### References.
 
 - Cannot use .bib file. Arxiv rejects the upload of .bib files.
 - .bib file must have the same filename as .tex file. E. g. main.tex should be paired with main.bbl
@@ -52,15 +51,15 @@ OR on sharelatex, go to “Recompile -> logs and output files-> other logs & fil
 \input{main.bbl}               % import bbl
 ```
 
-5. Upload.
+### Upload.
 
 - When you have a clean directory, make a zip file containing the needed files. This is what you will upload to arxiv.org
 
-6. License.
+### License.
 
 - Select "arXiv.org perpetual, non-exclusive license to distribute this article (Minimal rights required by arXiv.org. "
 
-7. Categorize.
+### Categorize.
 
 - computer science: software engineering
 - computer science: artificial intelligence
