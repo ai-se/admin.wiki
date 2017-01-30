@@ -1,6 +1,6 @@
 Really good advice for [writing a resume](https://github.com/ai-se/admin/blob/master/pdf/how2writeResume.pdf). 
 
-Many excellent points but the following really are thigns I've ehard from multiple sources. A resume should include quantifiable statements:
+Many excellent points but the following really are things I've heard from multiple sources. A resume should include quantifiable statements:
 
 - Increased x by %
 - Decreased x by %
