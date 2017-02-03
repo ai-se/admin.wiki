@@ -1,7 +1,7 @@
 Steps
 ===
 
-1. Go to https://github.com/opensciences/opensciences.github.io/issues/. Choose a task assigned to you.
+1. Go to [Openscience Visits](https://docs.google.com/spreadsheets/d/1Uf2rc1iXdt-QtjkjWHE6eZbVTeQcjanlygEbBv1tnig/edit?usp=sharing). Choose a task assigned to you.
 2. For example: https://github.com/opensciences/opensciences.github.io/issues/920
 3. Go the http://openscience.us/repo page provided in the issue description.
 
