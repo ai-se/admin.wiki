@@ -10,6 +10,7 @@ Steps
 ![](https://cloud.githubusercontent.com/assets/1433964/22593775/398bc000-e9ee-11e6-84fd-e1b97635282f.png) 
 6. Using your local SVN client checkout the files to a temp folder. To do this on a command line, use:
 
-```
+``` bash
+$ cd ~/tmp
 $ svn co --no-auth-cache https://terapromise.csc.ncsu.edu/repo/effort/cocomo/cocomo2/nasa93-dem
 ```
