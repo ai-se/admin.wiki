@@ -2,8 +2,11 @@ Steps
 ===
 
 1. Go to [Openscience Visits](https://docs.google.com/spreadsheets/d/1Uf2rc1iXdt-QtjkjWHE6eZbVTeQcjanlygEbBv1tnig/edit?usp=sharing). Choose a task assigned to you.
-2. For example: https://github.com/opensciences/opensciences.github.io/issues/920
-3. Go the http://openscience.us/repo page provided in the URL column.
+
+2. Go the http://openscience.us/repo page provided in the URL column.
+
+3. For example: http://openscience.us/repo/effort/cocomo/nasa93.html
+
 
 4. Now go to "Data in tera-PROMISE" link under URL
 ![](https://cloud.githubusercontent.com/assets/1433964/22593667/b599e02e-e9ed-11e6-8c10-c33970748588.png)
