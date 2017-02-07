@@ -1,0 +1,2 @@
+ - Learning ECL: [documentations](https://hpccsystems.com/download/documentation/learning-ecl)
+ - LexisNexis Training Center: [HPCC](https://learn.lexisnexis.com/hpcc), [Guide](https://drive.google.com/file/d/0ByRul2ma6xSBZzRHWV9HY3JPYmM)
