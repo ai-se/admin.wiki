@@ -64,3 +64,9 @@ OR on sharelatex, go to “Recompile -> logs and output files-> other logs & fil
 - computer science: software engineering
 - computer science: artificial intelligence
 - computer science: neural and evolutionary computing
+
+### Type 3 error?
+avoid the “type 3 font error” in IEEE submission/arXiv upload, you can:  
+1) open the eps figure by preview in macOS  
+2) file->export to pdf   
+3) upload the pdf figure into sharelatex.
