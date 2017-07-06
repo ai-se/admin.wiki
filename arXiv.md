@@ -35,8 +35,8 @@ to the first five lines of your .tex file.
 
 ### References.
 
-- Cannot use .bib file. Arxiv rejects the upload of .bib files.
-- .bib file must have the same filename as .tex file. E. g. main.tex should be paired with main.bbl
+- Cannot use .bib file. Arxiv rejects the upload of .bib files. Use .bbl file instead.
+- .bbl file must have the same filename as .tex file. E. g. main.tex should be paired with main.bbl
 Once get the .bbl file, edit .tex:
 -  To access those files, compile latex source files on local machine can generate .bbl file from .bib file.
 OR on sharelatex, go to “Recompile -> logs and output files-> other logs & files” , see bottom right of the screenshot:
