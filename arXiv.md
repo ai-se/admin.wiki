@@ -38,6 +38,13 @@ to the first five lines of your .tex file.
 - Cannot use .bib file. Arxiv rejects the upload of .bib files. Use .bbl file instead.
 - .bbl file must have the same filename as .tex file. E. g. main.tex should be paired with main.bbl
 Once get the .bbl file, edit .tex:
+
+```
+\bibliographystyle{plain}
+% \bibliography{sigproc} % don’t import bib
+\input{main.bbl}               % import bbl
+```
+
 -  To access those files, compile latex source files on local machine can generate .bbl file from .bib file.
 OR on sharelatex, go to “Recompile -> logs and output files-> other logs & files” , see bottom right of the screenshot:
 
@@ -45,11 +52,6 @@ OR on sharelatex, go to “Recompile -> logs and output files-> other logs & fil
 
 
 
-```
-\bibliographystyle{plain}
-% \bibliography{sigproc} % don’t import bib
-\input{main.bbl}               % import bbl
-```
 
 ### Upload.
 
