@@ -2,9 +2,13 @@ https://github.com/ai-se/ref_plain_to_bib
 
 by using [scholar.py](https://github.com/ckreibich/scholar.py), convert a list of plain references, e.g.:
 
-[1]	R. M. Bell, T. J. Ostrand, and E. J. Weyuker, "Looking for bugs in all the right places," in International Symposium on Software Testing and Analysis, Portland, Maine, 2006, pp. 61 - 72.
+[1]	R. M. Bell, T. J. Ostrand, and E. J. Weyuker, "Looking for bugs in all the right places," in International 
+Symposium on Software Testing and Analysis, Portland, Maine, 2006, pp. 61 - 72.
+
 [2]	N. Bettenburg, M. Nagappan, and A. E. Hassan, "Think locally, act globally: Improving defect and effort prediction models," in Proceedings of the 9th IEEE Working Conference on Mining Software Repositories, 2012, pp. 60-69.
+
 [3]	P. E. Black, L. Badger, B. Guttman, and E. Fong, "Dramatically Reducing Software Vulnerabilities," US Department of Commerce, US National Institute of Standards and Technology (NIST) Draft NISTIR 8151, October 2016.
+
 [4]	B. Boehm and V. R. Basili, "Software defect reduction top 10 list," Foundations of empirical software engineering: the legacy of Victor R. Basili, vol. 426, no. p. 37, 2005.
 
 to bibtex:
