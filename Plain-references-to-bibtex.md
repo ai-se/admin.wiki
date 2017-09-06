@@ -14,6 +14,7 @@ Symposium on Software Testing and Analysis, Portland, Maine, 2006, pp. 61 - 72.
 to bibtex:
 
 % [1]
+
 @inproceedings{bell2006looking,
   title={Looking for bugs in all the right places},
   author={Bell, Robert M and Ostrand, Thomas J and Weyuker, Elaine J},
@@ -25,6 +26,7 @@ to bibtex:
 
 
 % [2]
+
 @inproceedings{bettenburg2012think,
   title={Think locally, act globally: Improving defect and effort prediction models},
   author={Bettenburg, Nicolas and Nagappan, Meiyappan and Hassan, Ahmed E},
@@ -36,6 +38,7 @@ to bibtex:
 
 
 % [3]
+
 @article{black2016dramatically,
   title={Dramatically Reducing Software Vulnerabilities},
   author={Black, Paul E and Badger, Lee and Guttman, Barbara and Fong, Elizabeth},
@@ -44,6 +47,7 @@ to bibtex:
 
 
 % [4]
+
 @article{boehm2005software,
   title={Software defect reduction top 10 list},
   author={Boehm, Barry and Basili, Victor R},
