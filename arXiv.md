@@ -23,7 +23,7 @@ How: add
 \pdfoutput=1
 ```
 
-to the first five lines of your .tex file.
+to the first line of your .tex file.
 
 ### Figures.
 
