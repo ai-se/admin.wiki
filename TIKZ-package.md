@@ -1,3 +1,5 @@
+_Created by Jianfeng Chen. Contact jchen37@ncsu.edu_
+
 # Introduction
 Tikz is a Latex package to draw charts. This tutorial is using the following packages.  
 You should include them at the beginning.
@@ -7,7 +9,9 @@ You should include them at the beginning.
 \usepackage{amsmath}
 \usepackage{tikz}
 \usepackage{pgfplots}
-\usepackage{pgf-pie} % download from https://ctan.org/pkg/pgf-pie?lang=en
+\usetikzlibrary{shapes,arrows}
+\usepgfplotslibrary{statistics}  % for the boxplot stats
+\usepackage{pgf-pie} % for pie chart. download from https://ctan.org/pkg/pgf-pie?lang=en  unzip and put pgf-pie.sty into project
 ```
 
 More examples [here!](http://pgfplots.sourceforge.net/gallery.html)
@@ -147,6 +151,167 @@ In the text
 \end{tikzpicture}
 ```
 Output  
+
 ![pie](https://user-images.githubusercontent.com/3222148/54480138-4b778c00-47fb-11e9-9ebb-62b4e57c6d70.png)
 
 _More for pie chart at http://latex-cookbook.net/articles/pie-chart/_
+
+
+# Boxplot
+
+```tex
+\begin{tikzpicture}
+\begin{axis}[
+  boxplot/draw direction=y,
+  ylabel={time (s)},
+  height=8cm,
+  boxplot={
+      %
+      % Idea: 
+      %  place the 
+      %  group 1 at 0,2 + 0,4 + 0,6 + 0,8
+      %  group 2 at 1,2 + 1,4 + 1,6 + 1,8
+      %  group 3 at 2,2 + 2,4 + 2,6 + 2,8
+      %  group 3 at 3,2 + 3,4 + 3,6 + 3,8
+      %  
+      % in a formular:
+      draw position={1/5 + floor(\plotnumofactualtype/4) + 1/5*mod(\plotnumofactualtype,4)},
+      %
+      % that means the box extend must be at most 0.2 :
+      box extend=0.15,
+  },
+  % ... it also means that 1 unit in x controls the width:
+  x=3cm,
+  % ... and it means that we should describe intervals:
+  xtick={0,1,2,...,50},
+  x tick label as interval,
+  xticklabels={%
+      {Data set 1},%
+      {Data set 2},%
+  },
+  x tick label style={
+      text width=2.5cm,
+      align=center
+  },
+  cycle list={{red},{blue},{green},{purple}},
+]
+
+\addplot
+table[row sep=\\,y index=0] {
+data\\
+60\\
+516\\
+710\\
+503\\
+1253\\
+};
+\addplot
+table[row sep=\\,y index=0] {
+data\\
+759\\
+419\\
+309\\
+883\\
+299\\
+};
+\addplot
+table[row sep=\\,y index=0] {
+data\\
+516\\
+480\\
+1356\\
+200\\
+736\\
+};
+\addplot
+table[row sep=\\,y index=0] {
+data\\
+684\\
+340\\
+700\\
+325\\
+377\\
+};
+
+
+
+\addplot
+table[row sep=\\,y index=0] {
+data\\
+60\\
+516\\
+710\\
+503\\
+1253\\
+};
+\addplot
+table[row sep=\\,y index=0] {
+data\\
+759\\
+419\\
+309\\
+883\\
+299\\
+};
+\addplot
+table[row sep=\\,y index=0] {
+data\\
+516\\
+480\\
+1356\\
+200\\
+736\\
+};
+\addplot
+table[row sep=\\,y index=0] {
+data\\
+684\\
+340\\
+700\\
+325\\
+377\\
+};
+\end{axis}
+\end{tikzpicture}
+```
+Output
+
+![boxplot](https://user-images.githubusercontent.com/3222148/54480397-5ed82680-47fe-11e9-9c05-a5d5d029547a.png)
+
+_As you can see, in the above example, the data is embedded in the text. Obviously, we can put that in separate file._
+
+# Block diagram
+```tex
+\pgfdeclarelayer{background}
+\pgfdeclarelayer{foreground}
+\pgfsetlayers{background,main,foreground}
+\tikzstyle{sensor}=[draw, fill=blue!20, text width=5em,  text centered, minimum height=2.5em]
+\tikzstyle{ann} = [above, text width=5em]
+\tikzstyle{naveqs} = [sensor, text width=6em, fill=red!20, minimum height=12em, rounded corners]
+\def\blockdist{2.3}
+\def\edgedist{2.5}
+\begin{tikzpicture}
+    \node (naveq) [naveqs] {Navigation equations};
+    \path (naveq.140)+(-\blockdist,0) node (gyros) [sensor] {Gyros};
+    \path (naveq.-150)+(-\blockdist,0) node (accel) [sensor] {Accelero-meters};
+    
+    \path [draw, ->] (gyros) -- node [above] {$\alpha$}  (naveq.west |- gyros) ;
+    \path [draw, ->] (accel) -- node [above] {$\beta$}  (naveq.west |- accel);
+    \node (IMU) [below of=accel] {IMU};
+    \path (naveq.south west)+(-0.6,-0.4) node (INS) {INS};    
+
+    \begin{pgfonlayer}{background}
+        \path (gyros.west |- naveq.north)+(-0.5,0.3) node (a) {};
+        \path (INS.south -| naveq.east)+(+0.3,-0.2) node (b) {};
+        \path[fill=yellow!20,rounded corners, draw=black!50, dashed]
+            (a) rectangle (b);
+        \path (gyros.north west)+(-0.2,0.2) node (a) {};
+        \path (IMU.south -| gyros.east)+(+0.2,-0.2) node (b) {};
+        \path[fill=blue!10,rounded corners, draw=black!50, dashed]
+            (a) rectangle (b);
+    \end{pgfonlayer}
+\end{tikzpicture}
+```
+Output
+
+![block](https://user-images.githubusercontent.com/3222148/54480567-5bde3580-4800-11e9-8b5a-80418f34a69b.png)
