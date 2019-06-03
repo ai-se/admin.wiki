@@ -27,7 +27,6 @@ Miniconda3 will now be installed into this location:
 
 - Test python `python3/bin/python3`, should see
 ```
-[jchen37@c43 bin]$ ./python3
 Python 3.6.4 |Anaconda, Inc.| (default, Jan 16 2018, 18:10:19)
 [GCC 7.2.0] on linux
 Type "help", "copyright", "credits" or "license" for more information.
@@ -80,12 +79,30 @@ mkdir out err
 ```
 #!/bin/bash
 #
-#SBATCH --job-name=run_WORTHY_old
+#SBATCH --job-name=run_WORT
 #SBATCH --ntasks=1
 #SBATCH --time=01:30:00
 #SBATCH --error=err/%j.err
 #SBATCH --output=out/%j.out
 
-/home/unity_id/python3/bin/python3 /path/to/main.py -alg worthy -model $ID -r 10
+/home/unity_id/python3/bin/python3 /path/to/main.py -alg worthy -model $mid -r 10
 ```
-*Please note that I *
+**Note: the $mid will be set up outside**
+
+- Create the `ignition.sh`
+```shell
+for mid in {0..6}; do export mid; sbatch yyy.batch; done
+for mid in {0..6}; do export mid; sbatch yyy.batch; done
+```
+In this example, we will see algorithm `worthy` executed in model 0-6 for 20 repeats (each model, 10 repeats for one task)
+
+- Run the code by `sh ignition.sh`
+  - Monitoring `squeue`
+  - Cancel `scancel ###JOB_ID`
+```
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+            117339    normal run_WORT  jchen37  R       5:25      1 c99
+            117340    normal run_WORT  jchen37  R       5:25      1 c106
+            117341    normal run_WORT  jchen37  R       5:25      1 c80
+            117342    normal run_WORT  jchen37  R       5:25      1 c81
+```
