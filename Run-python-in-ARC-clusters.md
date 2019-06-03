@@ -108,5 +108,5 @@ In this example, we will see algorithm `worthy` executed in model 0-6 for 20 rep
 ```
 
 # Advanced topics
-https://slurm.schedmd.com/overview.html
-https://rcc.uchicago.edu/docs/tutorials/kicp-tutorials/running-jobs.html
+- https://slurm.schedmd.com/overview.html
+- https://rcc.uchicago.edu/docs/tutorials/kicp-tutorials/running-jobs.html
