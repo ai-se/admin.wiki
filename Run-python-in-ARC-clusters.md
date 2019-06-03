@@ -106,3 +106,7 @@ In this example, we will see algorithm `worthy` executed in model 0-6 for 20 rep
             117341    normal run_WORT  jchen37  R       5:25      1 c80
             117342    normal run_WORT  jchen37  R       5:25      1 c81
 ```
+
+# Advanced topics
+https://slurm.schedmd.com/overview.html
+https://rcc.uchicago.edu/docs/tutorials/kicp-tutorials/running-jobs.html
