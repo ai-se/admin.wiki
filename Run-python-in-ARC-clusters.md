@@ -2,6 +2,7 @@ _This article shows my practice on ARC system. Contact jchen37@ncsu.edu_
 
 # Account Preparation
 - Ask for the access see https://arcb.csc.ncsu.edu/~mueller/cluster/arc/
+- Cisco VPN is required when you are out of campus. https://oit.ncsu.edu/campus-it/campus-data-network/vpn/
 - Download the anaconda/miniconda install shell from https://www.anaconda.com/distribution/#download-section OR
 https://docs.conda.io/en/latest/miniconda.html
 - `scp xx.sh UNITY_ID@arc.csc.ncsu.edu:/home/UNITIY_ID/`
