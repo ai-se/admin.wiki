@@ -68,6 +68,8 @@ OR on sharelatex, go to “Recompile -> logs and output files-> other logs & fil
 - computer science: neural and evolutionary computing
 
 ### Type 3 font error?
+**NOTE: matplotlib may produce `type 3 error` in image. To avoid this, we can use `matplotlib.rcParams['text.usetex'] = True` to force matplotlib to produce Type 1 fonts.**
+
 avoid the “type 3 font font error” in IEEE submission/arXiv upload, you can:  
 1) open the eps figure by preview in macOS  
 2) file->export to pdf   
